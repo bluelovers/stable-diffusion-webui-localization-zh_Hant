@@ -52,9 +52,65 @@
     "ADetailer CFG scale": "ADetailer CFG 引導係數",
     "ADetailer CFG Scale": "ADetailer CFG 引導係數"
   },
+  "adetailer cfg scale 2nd": {
+    "ADetailer CFG scale 2nd": "After Detailer 提示詞引導係數 (CFG scale)",
+    "ADetailer CFG Scale 2nd": "ADetailer CFG 引導係數（單元 2）"
+  },
+  "adetailer cfg scale 3rd": {
+    "ADetailer CFG scale 3rd": "After Detailer 提示詞引導係數 (CFG scale)",
+    "ADetailer CFG Scale 3rd": "ADetailer CFG 引導係數（單元 3）"
+  },
+  "adetailer cfg scale 4th": {
+    "ADetailer CFG scale 4th": "After Detailer 提示詞引導係數 (CFG scale)",
+    "ADetailer CFG Scale 4th": "ADetailer CFG 引導係數（單元 4）"
+  },
+  "adetailer cfg scale 5th": {
+    "ADetailer CFG scale 5th": "After Detailer 提示詞引導係數 (CFG scale)",
+    "ADetailer CFG Scale 5th": "ADetailer CFG 引導係數（單元 5）"
+  },
+  "adetailer cfg scale 6th": {
+    "ADetailer CFG scale 6th": "After Detailer 提示詞引導係數 (CFG scale)",
+    "ADetailer CFG Scale 6th": "ADetailer CFG 引導係數（單元 6）"
+  },
+  "adetailer cfg scale 7th": {
+    "ADetailer CFG scale 7th": "After Detailer 提示詞引導係數 (CFG scale)",
+    "ADetailer CFG Scale 7th": "ADetailer CFG 引導係數（單元 7）"
+  },
+  "adetailer cfg scale 8th": {
+    "ADetailer CFG scale 8th": "After Detailer 提示詞引導係數 (CFG scale)",
+    "ADetailer CFG Scale 8th": "ADetailer CFG 引導係數（單元 8）"
+  },
   "adetailer checkpoint": {
     "ADetailer checkpoint": "ADetailer 模型",
     "ADetailer Checkpoint": "ADetailer 模型"
+  },
+  "adetailer checkpoint 2nd": {
+    "ADetailer checkpoint 2nd": "After Detailer 使用的 SD 模型",
+    "ADetailer Checkpoint 2nd": "ADetailer 模型（單元 2）"
+  },
+  "adetailer checkpoint 3rd": {
+    "ADetailer checkpoint 3rd": "After Detailer 使用的 SD 模型",
+    "ADetailer Checkpoint 3rd": "ADetailer 模型（單元 3）"
+  },
+  "adetailer checkpoint 4th": {
+    "ADetailer checkpoint 4th": "After Detailer 使用的 SD 模型",
+    "ADetailer Checkpoint 4th": "ADetailer 模型（單元 4）"
+  },
+  "adetailer checkpoint 5th": {
+    "ADetailer checkpoint 5th": "After Detailer 使用的 SD 模型",
+    "ADetailer Checkpoint 5th": "ADetailer 模型（單元 5）"
+  },
+  "adetailer checkpoint 6th": {
+    "ADetailer checkpoint 6th": "After Detailer 使用的 SD 模型",
+    "ADetailer Checkpoint 6th": "ADetailer 模型（單元 6）"
+  },
+  "adetailer checkpoint 7th": {
+    "ADetailer checkpoint 7th": "After Detailer 使用的 SD 模型",
+    "ADetailer Checkpoint 7th": "ADetailer 模型（單元 7）"
+  },
+  "adetailer checkpoint 8th": {
+    "ADetailer checkpoint 8th": "After Detailer 使用的 SD 模型",
+    "ADetailer Checkpoint 8th": "ADetailer 模型（單元 8）"
   },
   "adetailer detector": {
     "ADetailer detector": "ADetailer檢測",
@@ -72,13 +128,73 @@
     "ADetailer sampler": "ADetailer 採樣器",
     "ADetailer Sampler": "ADetailer 採樣器"
   },
+  "adetailer sampler 2nd": {
+    "ADetailer sampler 2nd": "After Detailer 採樣方法",
+    "ADetailer Sampler 2nd": "ADetailer 採樣器（單元 2）"
+  },
+  "adetailer sampler 3rd": {
+    "ADetailer sampler 3rd": "After Detailer 採樣方法",
+    "ADetailer Sampler 3rd": "ADetailer 採樣器（單元 3）"
+  },
+  "adetailer sampler 4th": {
+    "ADetailer sampler 4th": "After Detailer 採樣方法",
+    "ADetailer Sampler 4th": "ADetailer 採樣器（單元 4）"
+  },
+  "adetailer sampler 5th": {
+    "ADetailer sampler 5th": "After Detailer 採樣方法",
+    "ADetailer Sampler 5th": "ADetailer 採樣器（單元 5）"
+  },
+  "adetailer sampler 6th": {
+    "ADetailer sampler 6th": "After Detailer 採樣方法",
+    "ADetailer Sampler 6th": "ADetailer 採樣器（單元 6）"
+  },
+  "adetailer sampler 7th": {
+    "ADetailer sampler 7th": "After Detailer 採樣方法",
+    "ADetailer Sampler 7th": "ADetailer 採樣器（單元 7）"
+  },
+  "adetailer sampler 8th": {
+    "ADetailer sampler 8th": "After Detailer 採樣方法",
+    "ADetailer Sampler 8th": "ADetailer 採樣器（單元 8）"
+  },
   "adetailer scheduler": {
     "ADetailer Scheduler": "ADetailer 排程器",
     "ADetailer scheduler": "ADetailer 排程器"
   },
+  "adetailer scheduler 2nd": {
+    "ADetailer scheduler 2nd": "ADetailer 調度器 單元2",
+    "ADetailer Scheduler 2nd": "ADetailer 排程器（單元 2）"
+  },
   "adetailer steps": {
     "ADetailer steps": "After Detailer 疊代步數",
     "ADetailer Steps": "ADetailer 疊代步數"
+  },
+  "adetailer steps 2nd": {
+    "ADetailer steps 2nd": "After Detailer 疊代步數",
+    "ADetailer Steps 2nd": "ADetailer 疊代步數（單元 2）"
+  },
+  "adetailer steps 3rd": {
+    "ADetailer steps 3rd": "After Detailer 疊代步數",
+    "ADetailer Steps 3rd": "ADetailer 疊代步數（單元 3）"
+  },
+  "adetailer steps 4th": {
+    "ADetailer steps 4th": "After Detailer 疊代步數",
+    "ADetailer Steps 4th": "ADetailer 疊代步數（單元 4）"
+  },
+  "adetailer steps 5th": {
+    "ADetailer steps 5th": "After Detailer 疊代步數",
+    "ADetailer Steps 5th": "ADetailer 疊代步數（單元 5）"
+  },
+  "adetailer steps 6th": {
+    "ADetailer steps 6th": "After Detailer 疊代步數",
+    "ADetailer Steps 6th": "ADetailer 疊代步數（單元 6）"
+  },
+  "adetailer steps 7th": {
+    "ADetailer steps 7th": "After Detailer 疊代步數",
+    "ADetailer Steps 7th": "ADetailer 疊代步數（單元 7）"
+  },
+  "adetailer steps 8th": {
+    "ADetailer steps 8th": "After Detailer 疊代步數",
+    "ADetailer Steps 8th": "ADetailer 疊代步數（單元 8）"
   },
   "advanced options": {
     "Advanced Options": "進階選項",
@@ -120,6 +236,14 @@
   "append": {
     "Append": "追加至末尾",
     "append": "放後面"
+  },
+  "apply and quit": {
+    "Apply and quit": "套用更改並退出",
+    "Apply and Quit": "套用並結束"
+  },
+  "apply and restart ui": {
+    "Apply and restart UI": "更新並重新啟動使用者介面",
+    "Apply and Restart UI": "套用並重新啟動介面"
   },
   "apply horizontal flip": {
     "Apply Horizontal Flip": "套用水準翻轉",
@@ -285,6 +409,10 @@
     "CFG scale": "提示詞相關性（CFG）",
     "cfg scale": "提示詞相關性"
   },
+  "check for updates": {
+    "Check for updates": "檢查更新",
+    "Check for Updates": "檢查更新"
+  },
   "check progress": {
     "Check progress": "檢視進度",
     "Check Progress": "檢視進度"
@@ -355,9 +483,65 @@
     "ControlNet model": "ControlNet 模型",
     "ControlNet Model": "ControlNet 模型"
   },
+  "controlnet model 2nd": {
+    "ControlNet model 2nd": "ControlNet 模型",
+    "ControlNet Model 2nd": "ControlNet 模型（單元 2）"
+  },
+  "controlnet model 3rd": {
+    "ControlNet model 3rd": "ControlNet 模型",
+    "ControlNet Model 3rd": "ControlNet 模型（單元 3）"
+  },
+  "controlnet model 4th": {
+    "ControlNet model 4th": "ControlNet 模型",
+    "ControlNet Model 4th": "ControlNet 模型（單元 4）"
+  },
+  "controlnet model 5th": {
+    "ControlNet model 5th": "ControlNet 模型",
+    "ControlNet Model 5th": "ControlNet 模型（單元 5）"
+  },
+  "controlnet model 6th": {
+    "ControlNet model 6th": "ControlNet 模型",
+    "ControlNet Model 6th": "ControlNet 模型（單元 6）"
+  },
+  "controlnet model 7th": {
+    "ControlNet model 7th": "ControlNet 模型",
+    "ControlNet Model 7th": "ControlNet 模型（單元 7）"
+  },
+  "controlnet model 8th": {
+    "ControlNet model 8th": "ControlNet 模型",
+    "ControlNet Model 8th": "ControlNet 模型（單元 8）"
+  },
   "controlnet weight": {
     "ControlNet weight": "ControlNet 權重",
     "ControlNet Weight": "ControlNet 權重"
+  },
+  "controlnet weight 2nd": {
+    "ControlNet weight 2nd": "ControlNet 權重",
+    "ControlNet Weight 2nd": "ControlNet 權重（單元 2）"
+  },
+  "controlnet weight 3rd": {
+    "ControlNet weight 3rd": "ControlNet 權重",
+    "ControlNet Weight 3rd": "ControlNet 權重（單元 3）"
+  },
+  "controlnet weight 4th": {
+    "ControlNet weight 4th": "ControlNet 權重",
+    "ControlNet Weight 4th": "ControlNet 權重（單元 4）"
+  },
+  "controlnet weight 5th": {
+    "ControlNet weight 5th": "ControlNet 權重",
+    "ControlNet Weight 5th": "ControlNet 權重（單元 5）"
+  },
+  "controlnet weight 6th": {
+    "ControlNet weight 6th": "ControlNet 權重",
+    "ControlNet Weight 6th": "ControlNet 權重（單元 6）"
+  },
+  "controlnet weight 7th": {
+    "ControlNet weight 7th": "ControlNet 權重",
+    "ControlNet Weight 7th": "ControlNet 權重（單元 7）"
+  },
+  "controlnet weight 8th": {
+    "ControlNet weight 8th": "ControlNet 權重",
+    "ControlNet Weight 8th": "ControlNet 權重（單元 8）"
   },
   "controls the seed behavior that is used for animation. hover on the options to see more info": {
     "controls the seed behavior that is used for animation. Hover on the options to see more info": "控制用於製作動畫的隨機數種子行為。懸浮滑鼠指標在不同選項上檢視更多資訊。",
@@ -499,6 +683,10 @@
     "Eta noise seed delta": "Eta 噪點種子偏移（ENSD）",
     "ETA Noise Seed Delta": "Eta 噪點種子偏移量 (ENSD)"
   },
+  "expand items": {
+    "Expand items": "展開項目",
+    "Expand Items": "展開項目"
+  },
   "extensions": {
     "Extensions": "擴充功能",
     "extensions": "延伸模組"
@@ -611,6 +799,10 @@
     "Height": "高度",
     "height": "高度"
   },
+  "hide": {
+    "Hide": "隱藏",
+    "hide": "隱藏"
+  },
   "hires checkpoint": {
     "Hires checkpoint": "高解析度模型權重存檔點",
     "Hires Checkpoint": "高解析度修復主模型"
@@ -691,17 +883,125 @@
     "Inpaint denoising strength": "區域重繪幅度",
     "Inpaint Denoising Strength": "區域重繪幅度"
   },
+  "inpaint denoising strength 2nd": {
+    "Inpaint denoising strength 2nd": "區域重繪幅度",
+    "Inpaint Denoising Strength 2nd": "區域重繪幅度（單元 2）"
+  },
+  "inpaint denoising strength 3rd": {
+    "Inpaint denoising strength 3rd": "區域重繪幅度",
+    "Inpaint Denoising Strength 3rd": "區域重繪幅度（單元 3）"
+  },
+  "inpaint denoising strength 4th": {
+    "Inpaint denoising strength 4th": "區域重繪幅度",
+    "Inpaint Denoising Strength 4th": "區域重繪幅度（單元 4）"
+  },
+  "inpaint denoising strength 5th": {
+    "Inpaint denoising strength 5th": "區域重繪幅度",
+    "Inpaint Denoising Strength 5th": "區域重繪幅度（單元 5）"
+  },
+  "inpaint denoising strength 6th": {
+    "Inpaint denoising strength 6th": "區域重繪幅度",
+    "Inpaint Denoising Strength 6th": "區域重繪幅度（單元 6）"
+  },
+  "inpaint denoising strength 7th": {
+    "Inpaint denoising strength 7th": "區域重繪幅度",
+    "Inpaint Denoising Strength 7th": "區域重繪幅度（單元 7）"
+  },
+  "inpaint denoising strength 8th": {
+    "Inpaint denoising strength 8th": "區域重繪幅度",
+    "Inpaint Denoising Strength 8th": "區域重繪幅度（單元 8）"
+  },
   "inpaint height": {
     "inpaint height": "重繪高度",
     "Inpaint Height": "區域重繪高度"
+  },
+  "inpaint height 2nd": {
+    "inpaint height 2nd": "重繪高度",
+    "Inpaint Height 2nd": "區域重繪高度（單元 2）"
+  },
+  "inpaint height 3rd": {
+    "inpaint height 3rd": "重繪高度",
+    "Inpaint Height 3rd": "區域重繪高度（單元 3）"
+  },
+  "inpaint height 4th": {
+    "inpaint height 4th": "重繪高度",
+    "Inpaint Height 4th": "區域重繪高度（單元 4）"
+  },
+  "inpaint height 5th": {
+    "inpaint height 5th": "重繪高度",
+    "Inpaint Height 5th": "區域重繪高度（單元 5）"
+  },
+  "inpaint height 6th": {
+    "inpaint height 6th": "重繪高度",
+    "Inpaint Height 6th": "區域重繪高度（單元 6）"
+  },
+  "inpaint height 7th": {
+    "inpaint height 7th": "重繪高度",
+    "Inpaint Height 7th": "區域重繪高度（單元 7）"
+  },
+  "inpaint height 8th": {
+    "inpaint height 8th": "重繪高度",
+    "Inpaint Height 8th": "區域重繪高度（單元 8）"
   },
   "inpaint mask blur": {
     "Inpaint mask blur": "重繪遮罩邊緣模糊度",
     "Inpaint Mask Blur": "區域重繪遮罩模糊"
   },
+  "inpaint mask blur 2nd": {
+    "Inpaint mask blur 2nd": "重繪遮罩邊緣模糊度",
+    "Inpaint Mask Blur 2nd": "區域重繪遮罩模糊（單元 2）"
+  },
+  "inpaint mask blur 3rd": {
+    "Inpaint mask blur 3rd": "重繪遮罩邊緣模糊度",
+    "Inpaint Mask Blur 3rd": "區域重繪遮罩模糊（單元 3）"
+  },
+  "inpaint mask blur 4th": {
+    "Inpaint mask blur 4th": "重繪遮罩邊緣模糊度",
+    "Inpaint Mask Blur 4th": "區域重繪遮罩模糊（單元 4）"
+  },
+  "inpaint mask blur 5th": {
+    "Inpaint mask blur 5th": "重繪遮罩邊緣模糊度",
+    "Inpaint Mask Blur 5th": "區域重繪遮罩模糊（單元 5）"
+  },
+  "inpaint mask blur 6th": {
+    "Inpaint mask blur 6th": "重繪遮罩邊緣模糊度",
+    "Inpaint Mask Blur 6th": "區域重繪遮罩模糊（單元 6）"
+  },
+  "inpaint mask blur 7th": {
+    "Inpaint mask blur 7th": "重繪遮罩邊緣模糊度",
+    "Inpaint Mask Blur 7th": "區域重繪遮罩模糊（單元 7）"
+  },
+  "inpaint mask blur 8th": {
+    "Inpaint mask blur 8th": "重繪遮罩邊緣模糊度",
+    "Inpaint Mask Blur 8th": "區域重繪遮罩模糊（單元 8）"
+  },
   "inpaint only masked": {
     "Inpaint only masked": "僅重繪遮罩內容",
     "Inpaint Only Masked": "僅重繪遮罩區域"
+  },
+  "inpaint only masked 2nd": {
+    "Inpaint only masked 2nd": "僅重繪遮罩內容",
+    "Inpaint Only Masked 2nd": "僅重繪遮罩區域（單元 2）"
+  },
+  "inpaint only masked 3rd": {
+    "Inpaint only masked 3rd": "僅重繪遮罩內容",
+    "Inpaint Only Masked 3rd": "僅重繪遮罩區域（單元 3）"
+  },
+  "inpaint only masked 4th": {
+    "Inpaint only masked 4th": "僅重繪遮罩內容",
+    "Inpaint Only Masked 4th": "僅重繪遮罩區域（單元 4）"
+  },
+  "inpaint only masked 5th": {
+    "Inpaint only masked 5th": "僅重繪遮罩內容",
+    "Inpaint Only Masked 5th": "僅重繪遮罩區域（單元 5）"
+  },
+  "inpaint only masked 7th": {
+    "Inpaint only masked 7th": "僅重繪遮罩內容",
+    "Inpaint Only Masked 7th": "僅重繪遮罩區域（單元 7）"
+  },
+  "inpaint only masked 8th": {
+    "Inpaint only masked 8th": "僅重繪遮罩內容",
+    "Inpaint Only Masked 8th": "僅重繪遮罩區域（單元 8）"
   },
   "inpaint sketch": {
     "Inpaint sketch": "修復素描",
@@ -710,6 +1010,34 @@
   "inpaint width": {
     "inpaint width": "重繪寬度",
     "Inpaint Width": "區域重繪寬度"
+  },
+  "inpaint width 2nd": {
+    "inpaint width 2nd": "重繪寬度",
+    "Inpaint Width 2nd": "區域重繪寬度（單元 2）"
+  },
+  "inpaint width 3rd": {
+    "inpaint width 3rd": "重繪寬度",
+    "Inpaint Width 3rd": "區域重繪寬度（單元 3）"
+  },
+  "inpaint width 4th": {
+    "inpaint width 4th": "重繪寬度",
+    "Inpaint Width 4th": "區域重繪寬度（單元 4）"
+  },
+  "inpaint width 5th": {
+    "inpaint width 5th": "重繪寬度",
+    "Inpaint Width 5th": "區域重繪寬度（單元 5）"
+  },
+  "inpaint width 6th": {
+    "inpaint width 6th": "重繪寬度",
+    "Inpaint Width 6th": "區域重繪寬度（單元 6）"
+  },
+  "inpaint width 7th": {
+    "inpaint width 7th": "重繪寬度",
+    "Inpaint Width 7th": "區域重繪寬度（單元 7）"
+  },
+  "inpaint width 8th": {
+    "inpaint width 8th": "重繪寬度",
+    "Inpaint Width 8th": "區域重繪寬度（單元 8）"
   },
   "inpainting": {
     "Inpainting": "重繪",
@@ -756,12 +1084,16 @@
     "Learning Rate": "學習率",
     "Learning rate": "學習率"
   },
+  "leave empty for auto": {
+    "Leave empty for auto": "留空時自動生成",
+    "leave empty for auto": "留空自動決定"
+  },
   "left": {
     "left": "左",
     "Left": "左側"
   },
   "linear": {
-    "Linear": "線性（Linear）",
+    "Linear": "依序處理",
     "linear": "線性（linear）"
   },
   "live preview method": {
@@ -1183,6 +1515,34 @@
     "Restore faces after ADetailer": "在 After Detailer 之後修復臉部",
     "Restore Faces after ADetailer": "ADetailer 完成後修復臉部"
   },
+  "restore faces after adetailer 2nd": {
+    "Restore faces after ADetailer 2nd": "在 After Detailer 之後修復臉部",
+    "Restore Faces after ADetailer 2nd": "ADetailer 完成後修復臉部（單元 2）"
+  },
+  "restore faces after adetailer 3rd": {
+    "Restore faces after ADetailer 3rd": "在 After Detailer 之後修復臉部",
+    "Restore Faces after ADetailer 3rd": "ADetailer 完成後修復臉部（單元 3）"
+  },
+  "restore faces after adetailer 4th": {
+    "Restore faces after ADetailer 4th": "在 After Detailer 之後修復臉部",
+    "Restore Faces after ADetailer 4th": "ADetailer 完成後修復臉部（單元 4）"
+  },
+  "restore faces after adetailer 5th": {
+    "Restore faces after ADetailer 5th": "在 After Detailer 之後修復臉部",
+    "Restore Faces after ADetailer 5th": "ADetailer 完成後修復臉部（單元 5）"
+  },
+  "restore faces after adetailer 6th": {
+    "Restore faces after ADetailer 6th": "在 After Detailer 之後修復臉部",
+    "Restore Faces after ADetailer 6th": "ADetailer 完成後修復臉部（單元 6）"
+  },
+  "restore faces after adetailer 7th": {
+    "Restore faces after ADetailer 7th": "在 After Detailer 之後修復臉部",
+    "Restore Faces after ADetailer 7th": "ADetailer 完成後修復臉部（單元 7）"
+  },
+  "restore faces after adetailer 8th": {
+    "Restore faces after ADetailer 8th": "在 After Detailer 之後修復臉部",
+    "Restore Faces after ADetailer 8th": "ADetailer 完成後修復臉部（單元 8）"
+  },
   "right": {
     "right": "右",
     "Right": "右側"
@@ -1328,6 +1688,10 @@
     "Settings file Path can be relative to webui folder OR full - absolute": "設定檔案路徑可以相對於 SD-WebUI 根目錄，也可以是完整的絕對路徑",
     "settings file path can be relative to webui folder OR full - absolute": "設定檔案路徑可以相對於 SD-WebUI 根目錄，也可以是完整的絕對路徑"
   },
+  "show": {
+    "Show": "顯示",
+    "show": "顯示"
+  },
   "show all pages": {
     "Show all pages": "顯示所有頁面",
     "Show All Pages": "顯示所有頁面"
@@ -1411,6 +1775,10 @@
     "Startup profile": "啟動計時",
     "Startup Profile": "啟動效能分析"
   },
+  "state to restore": {
+    "State to restore": "待復原部分",
+    "State to Restore": "要還原的狀態"
+  },
   "status": {
     "Status": "狀態",
     "status": "狀態"
@@ -1488,7 +1856,7 @@
     "tile": "分塊"
   },
   "tile height": {
-    "Tile height": "圖塊高度",
+    "Tile height": "分塊高度",
     "tile height": "分塊高度",
     "Tile Height": "分塊高度"
   },
@@ -1497,7 +1865,7 @@
     "Tile Overlap": "分塊重疊範圍"
   },
   "tile width": {
-    "Tile width": "圖塊寬度",
+    "Tile width": "分塊寬度",
     "tile width": "分塊寬度",
     "Tile Width": "分塊寬度"
   },
@@ -1635,21 +2003,161 @@
     "Use separate CFG scale": "使用獨立的提示詞引導係數",
     "Use separate CFG Scale": "使用獨立 CFG 引導係數"
   },
+  "use separate cfg scale 2nd": {
+    "Use separate CFG scale 2nd": "使用獨立的提示詞引導係數",
+    "Use separate CFG Scale 2nd": "使用獨立 CFG 引導係數（單元 2）"
+  },
+  "use separate cfg scale 3rd": {
+    "Use separate CFG scale 3rd": "使用獨立的提示詞引導係數",
+    "Use separate CFG Scale 3rd": "使用獨立 CFG 引導係數（單元 3）"
+  },
+  "use separate cfg scale 4th": {
+    "Use separate CFG scale 4th": "使用獨立的提示詞引導係數",
+    "Use separate CFG Scale 4th": "使用獨立 CFG 引導係數（單元 4）"
+  },
+  "use separate cfg scale 5th": {
+    "Use separate CFG scale 5th": "使用獨立的提示詞引導係數",
+    "Use separate CFG Scale 5th": "使用獨立 CFG 引導係數（單元 5）"
+  },
+  "use separate cfg scale 6th": {
+    "Use separate CFG scale 6th": "使用獨立的提示詞引導係數",
+    "Use separate CFG Scale 6th": "使用獨立 CFG 引導係數（單元 6）"
+  },
+  "use separate cfg scale 7th": {
+    "Use separate CFG scale 7th": "使用獨立的提示詞引導係數",
+    "Use separate CFG Scale 7th": "使用獨立 CFG 引導係數（單元 7）"
+  },
+  "use separate cfg scale 8th": {
+    "Use separate CFG scale 8th": "使用獨立的提示詞引導係數",
+    "Use separate CFG Scale 8th": "使用獨立 CFG 引導係數（單元 8）"
+  },
   "use separate checkpoint": {
     "Use separate checkpoint": "使用獨立模型",
     "Use separate Checkpoint": "使用獨立模型"
+  },
+  "use separate checkpoint 2nd": {
+    "Use separate checkpoint 2nd": "使用獨立模型",
+    "Use separate Checkpoint 2nd": "使用獨立模型（單元 2）"
+  },
+  "use separate checkpoint 3rd": {
+    "Use separate checkpoint 3rd": "使用獨立模型",
+    "Use separate Checkpoint 3rd": "使用獨立模型（單元 3）"
+  },
+  "use separate checkpoint 4th": {
+    "Use separate checkpoint 4th": "使用獨立模型",
+    "Use separate Checkpoint 4th": "使用獨立模型（單元 4）"
+  },
+  "use separate checkpoint 5th": {
+    "Use separate checkpoint 5th": "使用獨立模型",
+    "Use separate Checkpoint 5th": "使用獨立模型（單元 5）"
+  },
+  "use separate checkpoint 6th": {
+    "Use separate checkpoint 6th": "使用獨立模型",
+    "Use separate Checkpoint 6th": "使用獨立模型（單元 6）"
+  },
+  "use separate checkpoint 7th": {
+    "Use separate checkpoint 7th": "使用獨立模型",
+    "Use separate Checkpoint 7th": "使用獨立模型（單元 7）"
+  },
+  "use separate checkpoint 8th": {
+    "Use separate checkpoint 8th": "使用獨立模型",
+    "Use separate Checkpoint 8th": "使用獨立模型（單元 8）"
   },
   "use separate noise multiplier": {
     "Use separate noise multiplier": "使用獨立噪點參數",
     "Use separate Noise Multiplier": "使用獨立雜訊倍數"
   },
+  "use separate noise multiplier 2nd": {
+    "Use separate noise multiplier 2nd": "使用獨立噪點參數",
+    "Use separate Noise Multiplier 2nd": "使用獨立雜訊倍數（單元 2）"
+  },
+  "use separate noise multiplier 3rd": {
+    "Use separate noise multiplier 3rd": "使用獨立噪點參數",
+    "Use separate Noise Multiplier 3rd": "使用獨立雜訊倍數（單元 3）"
+  },
+  "use separate noise multiplier 4th": {
+    "Use separate noise multiplier 4th": "使用獨立噪點參數",
+    "Use separate Noise Multiplier 4th": "使用獨立雜訊倍數（單元 4）"
+  },
+  "use separate noise multiplier 5th": {
+    "Use separate noise multiplier 5th": "使用獨立噪點參數",
+    "Use separate Noise Multiplier 5th": "使用獨立雜訊倍數（單元 5）"
+  },
+  "use separate noise multiplier 6th": {
+    "Use separate noise multiplier 6th": "使用獨立噪點參數",
+    "Use separate Noise Multiplier 6th": "使用獨立雜訊倍數（單元 6）"
+  },
+  "use separate noise multiplier 7th": {
+    "Use separate noise multiplier 7th": "使用獨立噪點參數",
+    "Use separate Noise Multiplier 7th": "使用獨立雜訊倍數（單元 7）"
+  },
+  "use separate noise multiplier 8th": {
+    "Use separate noise multiplier 8th": "使用獨立噪點參數",
+    "Use separate Noise Multiplier 8th": "使用獨立雜訊倍數（單元 8）"
+  },
   "use separate steps": {
     "Use separate steps": "使用獨立疊代步數",
     "Use separate Steps": "使用獨立疊代步數"
   },
+  "use separate steps 2nd": {
+    "Use separate steps 2nd": "使用獨立疊代步數",
+    "Use separate Steps 2nd": "使用獨立疊代步數（單元 2）"
+  },
+  "use separate steps 3rd": {
+    "Use separate steps 3rd": "使用獨立疊代步數",
+    "Use separate Steps 3rd": "使用獨立疊代步數（單元 3）"
+  },
+  "use separate steps 4th": {
+    "Use separate steps 4th": "使用獨立疊代步數",
+    "Use separate Steps 4th": "使用獨立疊代步數（單元 4）"
+  },
+  "use separate steps 5th": {
+    "Use separate steps 5th": "使用獨立疊代步數",
+    "Use separate Steps 5th": "使用獨立疊代步數（單元 5）"
+  },
+  "use separate steps 6th": {
+    "Use separate steps 6th": "使用獨立疊代步數",
+    "Use separate Steps 6th": "使用獨立疊代步數（單元 6）"
+  },
+  "use separate steps 7th": {
+    "Use separate steps 7th": "使用獨立疊代步數",
+    "Use separate Steps 7th": "使用獨立疊代步數（單元 7）"
+  },
+  "use separate steps 8th": {
+    "Use separate steps 8th": "使用獨立疊代步數",
+    "Use separate Steps 8th": "使用獨立疊代步數（單元 8）"
+  },
   "use separate width/height": {
     "Use separate width/height": "使用獨立重繪寬高",
     "Use separate Width/Height": "使用獨立寬度／高度"
+  },
+  "use separate width/height 2nd": {
+    "Use separate width/height 2nd": "使用獨立重繪寬高",
+    "Use separate Width/Height 2nd": "使用獨立寬度／高度（單元 2）"
+  },
+  "use separate width/height 3rd": {
+    "Use separate width/height 3rd": "使用獨立重繪寬高",
+    "Use separate Width/Height 3rd": "使用獨立寬度／高度（單元 3）"
+  },
+  "use separate width/height 4th": {
+    "Use separate width/height 4th": "使用獨立重繪寬高",
+    "Use separate Width/Height 4th": "使用獨立寬度／高度（單元 4）"
+  },
+  "use separate width/height 5th": {
+    "Use separate width/height 5th": "使用獨立重繪寬高",
+    "Use separate Width/Height 5th": "使用獨立寬度／高度（單元 5）"
+  },
+  "use separate width/height 6th": {
+    "Use separate width/height 6th": "使用獨立重繪寬高",
+    "Use separate Width/Height 6th": "使用獨立寬度／高度（單元 6）"
+  },
+  "use separate width/height 7th": {
+    "Use separate width/height 7th": "使用獨立重繪寬高",
+    "Use separate Width/Height 7th": "使用獨立寬度／高度（單元 7）"
+  },
+  "use separate width/height 8th": {
+    "Use separate width/height 8th": "使用獨立重繪寬高",
+    "Use separate Width/Height 8th": "使用獨立寬度／高度（單元 8）"
   },
   "user agent for requests": {
     "User agent for requests": "發送請求使用的 User-Agent",
